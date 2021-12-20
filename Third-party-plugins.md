@@ -1,0 +1,20 @@
+mdBook can be extended with external commands.
+See the [mdBook Guide](https://rust-lang.github.io/mdBook/for_developers/index.html) for more information about extending mdBook.
+The following is a list of community-developed plugins for extending mdBook.
+If you are an author of a plugin, feel free to add it to this list!
+
+## Preprocessors
+
+- [`mdbook-katex`](https://github.com/lzanini/mdbook-katex): A preprocessor rendering LaTex equations to HTML.
+- [`mdbook-classy`](https://github.com/Reviewable/mdbook-classy): Adds support for kramdown-style CSS class annotations to paragraphs.
+- [`mdbook-plantuml`](https://github.com/sytsereitsma/mdbook-plantuml): Renders [PlantUML](https://plantuml.com/) code blocks as images in your book.
+- [`mdbook-toc`](https://github.com/badboy/mdbook-toc): Adds inline Table of Contents.
+- [`mdbook-svgbob`](https://github.com/fzzr-/mdbook-svgbob): Turns ASCII diagrams into SVG.
+- [`mdbook-mermaid`](https://github.com/badboy/mdbook-mermaid): Uses [mermaid.js](https://mermaid-js.github.io/mermaid/#/) to create diagrams from text.
+
+## Backends
+
+* [`mdbook-linkcheck`](https://github.com/Michael-F-Bryan/mdbook-linkcheck): Checks for broken links.
+* [`mdbook-epub`](https://github.com/Michael-F-Bryan/mdbook-epub): An experimental EPUB generator.
+* [`mdbook-man`](https://github.com/vv9k/mdbook-man): Generates man pages.
+- [`mdbook-test`](https://github.com/Michael-F-Bryan/mdbook-test): A program to run the book's contents through [rust-skeptic](https://github.com/budziq/rust-skeptic) to verify everything compiles and runs correctly (similar to `rustdoc --test`)
