@@ -14,6 +14,7 @@ If you are an author of a plugin, feel free to add it to this list!
 
 ## Backends
 
+* [`mdbook-pdf`](https://github.com/HollowMan6/mdbook-pdf): Generate PDF, based on [headless_chrome](https://github.com/atroche/rust-headless-chrome) and [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/tot/Page/#method-printToPDF).
 * [`mdbook-linkcheck`](https://github.com/Michael-F-Bryan/mdbook-linkcheck): Checks for broken links.
 * [`mdbook-epub`](https://github.com/Michael-F-Bryan/mdbook-epub): An experimental EPUB generator.
 * [`mdbook-man`](https://github.com/vv9k/mdbook-man): Generates man pages.
