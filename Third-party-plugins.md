@@ -12,6 +12,8 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-svgbob`](https://github.com/fzzr-/mdbook-svgbob): Turns ASCII diagrams into SVG.
 - [`mdbook-mermaid`](https://github.com/badboy/mdbook-mermaid): Uses [mermaid.js](https://mermaid-js.github.io/mermaid/#/) to create diagrams from text.
 - [`mdbook-admonish`](https://github.com/tommilligan/mdbook-admonish): Adds support for Material Design admonishments, based on the [mkdocs-material](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) implementation.
+- [`mdbook-morsels`](https://github.com/ang-zeyu/morsels): Alternative client-side search solution.
+- [`mdbook-graphviz`](https://github.com/dylanowen/mdbook-graphviz): Renders graphs using Graphviz
 
 ## Backends
 
@@ -19,4 +21,8 @@ If you are an author of a plugin, feel free to add it to this list!
 * [`mdbook-linkcheck`](https://github.com/Michael-F-Bryan/mdbook-linkcheck): Checks for broken links.
 * [`mdbook-epub`](https://github.com/Michael-F-Bryan/mdbook-epub): An experimental EPUB generator.
 * [`mdbook-man`](https://github.com/vv9k/mdbook-man): Generates man pages.
-- [`mdbook-test`](https://github.com/Michael-F-Bryan/mdbook-test): A program to run the book's contents through [rust-skeptic](https://github.com/budziq/rust-skeptic) to verify everything compiles and runs correctly (similar to `rustdoc --test`)
+* [`mdbook-test`](https://github.com/Michael-F-Bryan/mdbook-test): A program to run the book's contents through [rust-skeptic](https://github.com/budziq/rust-skeptic) to verify everything compiles and runs correctly (similar to `rustdoc --test`)
+
+## Other
+
+* [`mdBook-pagetoc`](https://github.com/JorelAli/mdBook-pagetoc): Adds sidebar table of contents.
