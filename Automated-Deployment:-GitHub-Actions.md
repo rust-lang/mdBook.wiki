@@ -13,6 +13,7 @@ The following links are to some real-world projects, which you may want to look 
 * [rust-lang/mdbook](https://github.com/rust-lang/mdBook/blob/master/.github/workflows/deploy.yml)
 * [rust-lang/cargo](https://github.com/rust-lang/cargo/blob/master/.github/workflows/contrib.yml)
 * [rust-lang/book](https://github.com/rust-lang/book/blob/main/.github/workflows/main.yml)
+* [Jarmos-san/dev-workflow](https://github.com/Jarmos-san/dev-workflow/blob/main/.github/workflows/main.yml)
 
 ## Running Rust tests
 
