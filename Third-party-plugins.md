@@ -13,7 +13,8 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-mermaid`](https://github.com/badboy/mdbook-mermaid): Uses [mermaid.js](https://mermaid-js.github.io/mermaid/#/) to create diagrams from text.
 - [`mdbook-admonish`](https://github.com/tommilligan/mdbook-admonish): Adds support for Material Design admonishments, based on the [mkdocs-material](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) implementation.
 - [`mdbook-morsels`](https://github.com/ang-zeyu/morsels): Alternative client-side search solution.
-- [`mdbook-graphviz`](https://github.com/dylanowen/mdbook-graphviz): Renders graphs using Graphviz
+- [`mdbook-graphviz`](https://github.com/dylanowen/mdbook-graphviz): Renders graphs using Graphviz`
+- [`mdbook-template`](https://github.com/sgoudham/mdbook-template): A preprocessor that allows the re-usability of template files with dynamic arguments.
 
 ## Backends
 
