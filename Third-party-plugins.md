@@ -15,6 +15,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-admonish`](https://github.com/tommilligan/mdbook-admonish): Adds support for Material Design admonishments, based on the [mkdocs-material](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) implementation.
 - [`mdbook-morsels`](https://github.com/ang-zeyu/morsels): Alternative client-side search solution.
 - [`mdbook-graphviz`](https://github.com/dylanowen/mdbook-graphviz): Renders graphs using Graphviz
+- [`mdbook-tera`](https://github.com/avitex/mdbook-tera): A Tera preprocessor that allows template-based rendering
 - [`mdbook-template`](https://github.com/sgoudham/mdbook-template): A preprocessor that allows the re-usability of template files with dynamic arguments.
 - [`mdbook-footnote`](https://github.com/daviddrysdale/mdbook-footnote): Adds support for footnotes.
 - [`mdbook-indexing`](https://github.com/daviddrysdale/mdbook-indexing): Adds support for index generation.
