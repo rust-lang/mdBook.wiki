@@ -19,6 +19,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-template`](https://github.com/sgoudham/mdbook-template): A preprocessor that allows the re-usability of template files with dynamic arguments.
 - [`mdbook-footnote`](https://github.com/daviddrysdale/mdbook-footnote): Adds support for footnotes.
 - [`mdbook-indexing`](https://github.com/daviddrysdale/mdbook-indexing): Adds support for index generation.
+- [`mdbook-cmdrun`](https://github.com/FauconFan/mdbook-cmdrun): A preprocessor that runs arbitrary commands and replace the stdout of these commands inside the markdown file.  
 
 ## Backends
 
