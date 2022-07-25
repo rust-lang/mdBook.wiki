@@ -82,7 +82,7 @@ jobs:
         mv ../book/* .
         git add .
         git commit -m "Deploy $GITHUB_SHA to gh-pages"
-        git push --force -u gh-pages
+        git push --force --set-upstream origin gh-pages
 ```
 
 ##  XAMPPRocky/deploy-mdbook 
