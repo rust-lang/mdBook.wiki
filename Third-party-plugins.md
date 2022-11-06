@@ -23,6 +23,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-haskell`](https://github.com/j-rockel/mdbook-haskell): Source code includes for Haskell.
 - [`mdbook-i18n`](https://github.com/funkill/mdbook-i18n): Enhance multi-lang version.
 - [`mdbook-keeper`](https://github.com/tfpk/mdbook-keeper): Better testing support for mdbook -- add third party crates and do testing during build.
+- [`mdbook-yml-header`](https://github.com/dvogt23/mdbook-yml-header): Clean up the yml-header in top of files from ie. [obsidian](https://obsidian.md/)
 
 ## Backends
 
