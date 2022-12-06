@@ -15,7 +15,7 @@ pages:
   script:
     - mdbook build -d public
   rules:
-    - if: '$CI_COMMIT_REF_NAME == "$CI_DEFAULT_BRANCH"'
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
   artifacts:
     paths:
       - public
