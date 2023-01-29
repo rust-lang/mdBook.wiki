@@ -13,7 +13,6 @@ The following links are to some real-world projects, which you may want to look 
 * [rust-lang/mdbook](https://github.com/rust-lang/mdBook/blob/master/.github/workflows/deploy.yml)
 * [rust-lang/cargo](https://github.com/rust-lang/cargo/blob/master/.github/workflows/contrib.yml)
 * [rust-lang/book](https://github.com/rust-lang/book/blob/main/.github/workflows/main.yml)
-* [Jarmos-san/dev-workflow](https://github.com/Jarmos-san/dev-workflow/blob/main/.github/workflows/main.yml)
 
 ## Running Rust tests
 
@@ -146,6 +145,10 @@ The following workflow will build the book & deploy the contents to Vercel;
 ```yaml
 name: Build Book & Deploy to Vercel
 
+env:
+  VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+  VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
 on: [push]
 
 jobs:
@@ -170,16 +173,9 @@ jobs:
       - name: Install Vercel CLI
         run: npm install --global vercel
 
-      - name: Deploy static content to Vercel
-        run: |
-          productionFlag=""
-          if [[ ${GITHUB_REF} == "refs/heads/main" ]]; then
-            productionFlag="--prod"
-          fi
+      - name: Pull Vercel environment information
+        run: vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
 
-          vercel book --token ${VERCEL_TOKEN} $productionFlag
-        env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
-          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      - name: Deploy to Vercel
+        run: vercel book --prod --token=${{ secrets.VERCEL_TOKEN }}
 ```
