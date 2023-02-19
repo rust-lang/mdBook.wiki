@@ -26,6 +26,9 @@ jobs:
   test:
     name: Test
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # To push a branch 
+      pull-requests: write  # To create a PR from that branch
     steps:
     - uses: actions/checkout@master
     - name: Install Rust
@@ -57,6 +60,9 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # To push a branch 
+      pull-requests: write  # To create a PR from that branch
     steps:
     - uses: actions/checkout@v3
       with:
@@ -94,6 +100,9 @@ on: [push]
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # To push a branch 
+      pull-requests: write  # To create a PR from that branch
     steps:
       - uses: actions/checkout@v2
       - uses: XAMPPRocky/deploy-mdbook@v1.1
@@ -120,6 +129,9 @@ jobs:
   build:
     name: Build, Test and Deploy
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # To push a branch 
+      pull-requests: write  # To create a PR from that branch
     steps:
       - uses: actions/checkout@v2
       - uses: actions-rs/toolchain@v1
@@ -154,6 +166,9 @@ on: [push]
 jobs:
   buildAndDeploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # To push a branch 
+      pull-requests: write  # To create a PR from that branch
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v3
