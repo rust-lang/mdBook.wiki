@@ -4,7 +4,7 @@ See [[Automated Deployment: GitHub Actions]] for instructions if you are using G
 *note: you may want to use different tmp dirs*:
 
 ```sh
-git worktree add /tmp/gh-pages
+git worktree add /tmp/book gh-pages
 mdbook build
 rm -rf /tmp/book/* # this won't delete the .git directory
 cp -rp book/* /tmp/book/
