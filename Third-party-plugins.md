@@ -22,6 +22,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-cmdrun`](https://github.com/FauconFan/mdbook-cmdrun): A preprocessor that runs arbitrary commands and replace the stdout of these commands inside the markdown file.  
 - [`mdbook-haskell`](https://github.com/j-rockel/mdbook-haskell): Source code includes for Haskell.
 - [`mdbook-i18n`](https://github.com/funkill/mdbook-i18n): Enhance multi-lang version.
+- [`mdbook-i18n-helpers`](https://github.com/google/mdbook-i18n-helpers): Translation support using a Gettext-based workflow.
 - [`mdbook-keeper`](https://github.com/tfpk/mdbook-keeper): Better testing support for mdbook -- add third party crates and do testing during build.
 - [`mdbook-yml-header`](https://github.com/dvogt23/mdbook-yml-header): Clean up the yml-header in top of files from ie. [obsidian](https://obsidian.md/)
 - [`mdbook-private`](https://github.com/RealAtix/mdbook-private): A preprocessor that allows for private sections to be defined and hidden or kept.
@@ -33,6 +34,8 @@ If you are an author of a plugin, feel free to add it to this list!
 * [`mdbook-epub`](https://github.com/Michael-F-Bryan/mdbook-epub): An experimental EPUB generator.
 * [`mdbook-man`](https://github.com/vv9k/mdbook-man): Generates man pages.
 * [`mdbook-test`](https://github.com/Michael-F-Bryan/mdbook-test): A program to run the book's contents through [rust-skeptic](https://github.com/budziq/rust-skeptic) to verify everything compiles and runs correctly (similar to `rustdoc --test`)
+* [`mdbook-i18n-helpers`](https://github.com/google/mdbook-i18n-helpers): Extract translatable text to a Gettext `.po` file.
+
 
 ## Other
 
