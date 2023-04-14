@@ -75,7 +75,7 @@ jobs:
         url="https://github.com/rust-lang/mdbook/releases/download/${tag}/mdbook-${tag}-x86_64-unknown-linux-gnu.tar.gz"
         mkdir mdbook
         curl -sSL $url | tar -xz --directory=./mdbook
-        cho `pwd`/mdbook >> $GITHUB_PATH
+        echo `pwd`/mdbook >> $GITHUB_PATH
     - name: Deploy GitHub Pages
       run: |
         # This assumes your book is in the root of your repository.
