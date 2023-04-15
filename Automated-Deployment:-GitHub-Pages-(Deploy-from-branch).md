@@ -1,4 +1,5 @@
-The following contains general instructions on how to deploy to GitHub Pages.
+The following contains general instructions on how to deploy to GitHub Pages from a branch.
+
 See [[Automated Deployment: GitHub Pages (Actions)]] for instructions if you are using GitHub Actions.
 
 *note: you may want to use different tmp dirs*:
