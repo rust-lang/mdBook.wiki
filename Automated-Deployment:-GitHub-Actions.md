@@ -1,5 +1,8 @@
 The following examples show various ways to use [GitHub Actions](https://docs.github.com/en/actions).
-Some of these examples will publish to [GitHub Pages](https://docs.github.com/en/pages). In Settings->Pages, choose `Deploy from a branch` (`gh-pages`) instead of `GitHub Actions`.
+
+Some of these examples will publish to [GitHub Pages](https://docs.github.com/en/pages). 
+
+In Settings->Pages, choose `Deploy from a branch` (`gh-pages`) instead of `GitHub Actions`.
 
 ## Real-world examples
 
