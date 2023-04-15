@@ -52,7 +52,10 @@ jobs:
 
 ## GitHub Pages Deploy
 
-The following example shows a basic example that does not require any external actions or dependencies to deploy to GitHub Pages.
+### Basic Example
+
+The following does not require any external actions or dependencies to deploy to GitHub Pages.
+
 Add this file to `.github/workflows/deploy.yml`:
 
 ```yml
@@ -97,7 +100,7 @@ jobs:
         git push --force --set-upstream origin gh-pages
 ```
 
-##  XAMPPRocky/deploy-mdbook 
+###  XAMPPRocky/deploy-mdbook 
 
 The following example uses an action from https://github.com/XAMPPRocky/deploy-mdbook to publish to GitHub Pages.
 
@@ -117,7 +120,7 @@ jobs:
             token: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-## JamesIves/github-pages-deploy-action
+### JamesIves/github-pages-deploy-action
 
 The following example uses an action from https://github.com/JamesIves/github-pages-deploy-action to publish to GitHub Pages.
 
