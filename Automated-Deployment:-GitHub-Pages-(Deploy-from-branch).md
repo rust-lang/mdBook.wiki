@@ -1,5 +1,5 @@
 The following contains general instructions on how to deploy to GitHub Pages.
-See [[Automated Deployment: GitHub Actions]] for instructions if you are using GitHub Actions.
+See [[Automated Deployment: GitHub Pages (Actions)]] for instructions if you are using GitHub Actions.
 
 *note: you may want to use different tmp dirs*:
 
