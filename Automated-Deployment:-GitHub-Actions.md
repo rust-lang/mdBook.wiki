@@ -2,8 +2,6 @@ The following examples show various ways to use [GitHub Actions](https://docs.gi
 
 Some of these examples will publish to [GitHub Pages](https://docs.github.com/en/pages). 
 
-In Settings->Pages, choose `Deploy from a branch` (`gh-pages`) instead of `GitHub Actions`.
-
 ## Real-world examples
 
 The examples below are simplified, intended to illustrate basic usage.
@@ -56,7 +54,7 @@ jobs:
 
 The following example uses GitHub Pages's [Deploy via Actions](https://github.com/actions/deploy-pages).
 
-**This requires enabling Settings -> Pages -> Deploy via Actions in your GitHub repository**.
+**In Settings->Pages, choose `GitHub Actions` (`gh-pages`) instead of `Deploy from a branch`.**
 
 Add this file to `.github/workflows/deploy.yml`:
 
@@ -72,7 +70,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write  # To push a branch 
-      pull-requests: write  # To create a PR from that branch
+      pages: write  # To push to a GitHub Pages site
+      id-token: write # To update the deployment status
     steps:
       - uses: actions/checkout@v3
         with:
