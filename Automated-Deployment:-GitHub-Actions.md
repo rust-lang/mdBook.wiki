@@ -52,7 +52,51 @@ jobs:
 
 ## GitHub Pages Deploy
 
-### Basic Example
+### Using deploy via actions
+
+The following example uses GitHub Pages's [Deploy via Actions](https://github.com/actions/deploy-pages).
+
+**This requires enabling Settings -> Pages -> Deploy via Actions in your GitHub repository**.
+
+Add this file to `.github/workflows/deploy.yml`:
+
+```yml
+name: Deploy
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # To push a branch 
+      pull-requests: write  # To create a PR from that branch
+    steps:
+    - uses: actions/checkout@v3
+      with:
+        fetch-depth: 0
+    - name: Install latest mdbook
+      run: |
+        tag=$(curl 'https://api.github.com/repos/rust-lang/mdbook/releases/latest' | jq -r '.tag_name')
+        url="https://github.com/rust-lang/mdbook/releases/download/${tag}/mdbook-${tag}-x86_64-unknown-linux-gnu.tar.gz"
+        mkdir mdbook
+        curl -sSL $url | tar -xz --directory=./mdbook
+        echo `pwd`/mdbook >> $GITHUB_PATH
+      - name: Setup Pages
+        uses: actions/configure-pages@v2
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v1
+        with:
+          # Upload entire repository
+          path: 'book'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v1
+```
+
+### Raw Example
 
 The following does not require any external actions or dependencies to deploy to GitHub Pages.
 
