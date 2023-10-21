@@ -17,7 +17,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-graphviz`](https://github.com/dylanowen/mdbook-graphviz): Renders graphs using Graphviz
 - [`mdbook-tera`](https://github.com/avitex/mdbook-tera): A Tera preprocessor that allows template-based rendering
 - [`mdbook-template`](https://github.com/sgoudham/mdbook-template): A preprocessor that allows the re-usability of template files with dynamic arguments.
-- [`mdbook-footnote`](https://github.com/daviddrysdale/mdbook-footnote): Adds support for footnotes.
+- [`mdbook-footnote`](https://github.com/daviddrysdale/mdbook-footnote): Adds support for auto-numbered footnotes.
 - [`mdbook-indexing`](https://github.com/daviddrysdale/mdbook-indexing): Adds support for index generation.
 - [`mdbook-cmdrun`](https://github.com/FauconFan/mdbook-cmdrun): A preprocessor that runs arbitrary commands and replace the stdout of these commands inside the markdown file.  
 - [`mdbook-haskell`](https://github.com/j-rockel/mdbook-haskell): Source code includes for Haskell.
@@ -37,6 +37,7 @@ If you are an author of a plugin, feel free to add it to this list!
 * [`mdbook-man`](https://github.com/vv9k/mdbook-man): Generates man pages.
 * [`mdbook-test`](https://github.com/Michael-F-Bryan/mdbook-test): A program to run the book's contents through [rust-skeptic](https://github.com/budziq/rust-skeptic) to verify everything compiles and runs correctly (similar to `rustdoc --test`)
 * [`mdbook-i18n-helpers`](https://github.com/google/mdbook-i18n-helpers): Extract translatable text to a Gettext `.po` file.
+* [`mdbook-asciidoc`](https://github.com/daviddrysdale/mdbook-asciidoc): Experimental [AsciiDoc](https://docs.asciidoctor.org/asciidoc/latest/) generator.
 
 
 ## Other
