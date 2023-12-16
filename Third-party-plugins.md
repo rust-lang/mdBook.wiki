@@ -44,3 +44,4 @@ If you are an author of a plugin, feel free to add it to this list!
 ## Other
 
 * [`mdBook-pagetoc`](https://github.com/JorelAli/mdBook-pagetoc): Adds sidebar table of contents.
+* [`mdbook-whichlang`](https://github.com/phoenixr-codes/mdbook-whichlang/tree/master): Powerful Code Blocks for mdBook
