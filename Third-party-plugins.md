@@ -40,6 +40,7 @@ If you are an author of a plugin, feel free to add it to this list!
 * [`mdbook-test`](https://github.com/Michael-F-Bryan/mdbook-test): A program to run the book's contents through [rust-skeptic](https://github.com/budziq/rust-skeptic) to verify everything compiles and runs correctly (similar to `rustdoc --test`)
 * [`mdbook-i18n-helpers`](https://github.com/google/mdbook-i18n-helpers): Extract translatable text to a Gettext `.po` file.
 * [`mdbook-asciidoc`](https://github.com/daviddrysdale/mdbook-asciidoc): Experimental [AsciiDoc](https://docs.asciidoctor.org/asciidoc/latest/) generator.
+* [`mdbook-pandoc`](https://github.com/max-heller/mdbook-pandoc): Generate PDFs and more with [Pandoc](https://pandoc.org/).
 
 
 ## Other
