@@ -30,6 +30,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-yapp`](https://github.com/wisbery/yapp): A preprocessor for mdbook that simply replaces text in chapters.
 - [`mdbook-inline-highlighting`](https://github.com/phoenixr-codes/mdbook-inline-highlighting): mdBook preprocessor that enables support for inline highlighting.
 - [`mdbook-webinclude`](https://github.com/phoenixr-codes/mdbook-webinclude): A preprocessor that includes content over HTTP
+- [`mdbook-numeq`](https://github.com/yannickseurin/mdbook-numeq): A preprocessor to automatically number centered equations and later create a link to these equations for a "LaTeX" type experience.
 
 ## Backends
 
