@@ -33,6 +33,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-numeq`](https://github.com/yannickseurin/mdbook-numeq): A preprocessor to automatically number centered equations and later create a link to these equations for a "LaTeX" type experience.
 - [`mdbook-numthm`](https://github.com/yannickseurin/mdbook-numthm): A preprocessor to automatically number theorems, lemmas, etc.
 - [`mdbook-mathpunc`](https://github.com/yannickseurin/mdbook-mathpunc): A preprocessor that prevents line breaks between inline math blocks and punctuation marks when using mdbook-katex.
+- [`mdbook-embedify`](https://github.com/MR-Addict/mdbook-embedify): A preprocessor that allows you to embed apps to your book, like youtube, codepen and some other apps.
 
 ## Backends
 
