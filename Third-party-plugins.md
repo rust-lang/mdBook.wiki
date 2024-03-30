@@ -38,6 +38,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-alerts`](https://github.com/lambdalisue/rs-mdbook-alerts): A preprocessor that add [GitHub Flavored Markdown's Alerts](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts) (similar to [Obsidian's Callouts](https://help.obsidian.md/Editing+and+formatting/Callouts)) syntax support
 - [`mdbook-repl`](https://github.com/MR-Addict/mdbook-repl): A preprocessor that allows you to execute code in your markdown book without any server. Python, Typescript, Javascript etc.
 - [`mdbook-image-size`](https://github.com/lhybdv/mdbook-image-size): A preprocessor that supports image size syntax.
+- [`mdbook-shiftinclude`](https://github.com/daviddrysdale/mdbook-shiftinclude): A preprocessor that allows included files to be shifted left or right.
 
 ## Backends
 
