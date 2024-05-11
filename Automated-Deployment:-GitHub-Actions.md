@@ -27,9 +27,6 @@ jobs:
   test:
     name: Test
     runs-on: ubuntu-latest
-    permissions:
-      contents: write  # To push a branch 
-      pull-requests: write  # To create a PR from that branch
     steps:
     - uses: actions/checkout@master
     - name: Install Rust
