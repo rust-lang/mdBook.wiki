@@ -50,6 +50,7 @@ If you are an author of a plugin, feel free to add it to this list!
 * [`mdbook-i18n-helpers`](https://github.com/google/mdbook-i18n-helpers): Extract translatable text to a Gettext `.po` file.
 * [`mdbook-asciidoc`](https://github.com/daviddrysdale/mdbook-asciidoc): Experimental [AsciiDoc](https://docs.asciidoctor.org/asciidoc/latest/) generator.
 * [`mdbook-pandoc`](https://github.com/max-heller/mdbook-pandoc): Generate PDFs and more with [Pandoc](https://pandoc.org/).
+* [`mdbook-typst`](https://github.com/LegNeato/mdbook-typst): Generate PDFs, PNGs, SVGs, and raw [Typst](https://github.com/typst/typst) markup.
 
 
 ## Other
