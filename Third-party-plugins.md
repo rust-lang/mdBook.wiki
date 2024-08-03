@@ -5,7 +5,7 @@ If you are an author of a plugin, feel free to add it to this list!
 
 ## Preprocessors
 
-- [`mdbook-journal`](https://benfalk.github.io/mdbook-journal/):  Structured markdown data with templating
+- [`mdbook-journal`](https://benfalk.github.io/mdbook-journal/):  Workflow tool that allows you to generate templated documentation, notes, measurements... 
 - [`mdbook-blocks`](https://github.com/SlipperyBrick/Blocks): Add beautiful Bootstrap components to your books, also supports a live viewer for vscode to write and preview your books contents in real-time!
 - [`mdbook-katex`](https://github.com/lzanini/mdbook-katex): A preprocessor rendering LaTex equations to HTML.
 - [`mdbook-classy`](https://github.com/Reviewable/mdbook-classy): Adds support for kramdown-style CSS class annotations to paragraphs.
