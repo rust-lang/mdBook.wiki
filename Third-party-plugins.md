@@ -41,6 +41,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-image-size`](https://github.com/lhybdv/mdbook-image-size): A preprocessor that supports image size syntax.
 - [`mdbook-shiftinclude`](https://github.com/daviddrysdale/mdbook-shiftinclude): A preprocessor that allows included files to be shifted left or right.
 - [`mdbook-codeblocks`](https://github.com/Roms1383/mdbook-codeblocks): A preprocessor to prepend customizable vignette to code blocks.
+- [`mdbook-force-relative-links`](https://github.com/poliorcetics/mdbook-force-relative-links): A preprocessor to transform absolute links into relative ones 
 
 ## Backends
 
