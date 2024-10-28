@@ -34,6 +34,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-pikchr`](https://github.com/podsvirov/mdbook-pikchr): Renders [Pikchr](https://pikchr.org/) code blocks as SVG images in your book.
 - [`mdbook-plantuml`](https://github.com/sytsereitsma/mdbook-plantuml): Renders [PlantUML](https://plantuml.com/) code blocks as images in your book.
 - [`mdbook-private`](https://github.com/RealAtix/mdbook-private): A preprocessor that allows for private sections to be defined and hidden or kept.
+- [`mdbook-reading-time`](https://github.com/pawurb/mdbook-reading-time): A preprocessor that calculates word count and reading time.
 - [`mdbook-repl`](https://github.com/MR-Addict/mdbook-repl): A preprocessor that allows you to execute code in your markdown book without any server. Python, Typescript, Javascript etc.
 - [`mdbook-shiftinclude`](https://github.com/daviddrysdale/mdbook-shiftinclude): A preprocessor that allows included files to be shifted left or right.
 - [`mdbook-svgbob`](https://github.com/fzzr-/mdbook-svgbob): Turns ASCII diagrams into SVG.
