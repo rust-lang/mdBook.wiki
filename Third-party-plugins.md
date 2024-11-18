@@ -9,7 +9,8 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-alerts`](https://github.com/lambdalisue/rs-mdbook-alerts): A preprocessor that add [GitHub Flavored Markdown's Alerts](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts) (similar to [Obsidian's Callouts](https://help.obsidian.md/Editing+and+formatting/Callouts)) syntax support
 - [`mdbook-blocks`](https://github.com/SlipperyBrick/Blocks): Add beautiful Bootstrap components to your books, also supports a live viewer for vscode to write and preview your books contents in real-time!
 - [`mdbook-classy`](https://github.com/Reviewable/mdbook-classy): Adds support for kramdown-style CSS class annotations to paragraphs.
-- [`mdbook-cmdrun`](https://github.com/FauconFan/mdbook-cmdrun): A preprocessor that runs arbitrary commands and replace the stdout of these commands inside the markdown file.  
+- [`mdbook-cmdrun`](https://github.com/FauconFan/mdbook-cmdrun): A preprocessor that runs arbitrary commands and replace the stdout of these commands inside the markdown file.
+- [mdbook-djot](https://github.com/dcampbell24/mdbook-djot): A preprocessor to parse Djot (`.dj`) files into html.
 - [`mdbook-codeblocks`](https://github.com/Roms1383/mdbook-codeblocks): A preprocessor to prepend customizable vignette to code blocks.
 - [`mdbook-embedify`](https://github.com/MR-Addict/mdbook-embedify): A preprocessor that allows you to embed apps to your book, like youtube, codepen and some other apps.
 - [`mdbook-footnote`](https://github.com/daviddrysdale/mdbook-footnote): Adds support for auto-numbered footnotes.
