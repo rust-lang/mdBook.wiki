@@ -31,7 +31,7 @@ mdbook build --dest-dir /var/www/html/
 sscli -b https://<your.domain.name> -r /var/www/html/
 ```
 
-## 404 Pages
+## 404 Pages (Global Setup)
 
 Add a `404.md` file to the root directory of your book.
 Deploy your site: `mdbook build --dest-dir /var/www/html/`
