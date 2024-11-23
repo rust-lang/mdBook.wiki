@@ -25,10 +25,21 @@ npm -v # should print `10.9.0`
 npm i -g static-sitemap-cli
 ```
 
-Everytime you update your site:
+## robots.txt
+
+You can create an empty `robots.txt` file to allow crawling everything or you can [restrict access](https://en.wikipedia.org/wiki/Robots.txt).  
+
+## Everytime you update your site
 ```sh
 mdbook build --dest-dir /var/www/html/
 sscli -b https://<your.domain.name> -r /var/www/html/
+
+touch /var/www/html/robot.txt
+# OR
+cat > /var/www/html.robots.txt <<EOF 
+User-agent: *
+Allow: /
+EOF
 ```
 
 ## 404 Pages (Global Setup)
