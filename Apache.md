@@ -1,9 +1,5 @@
 # Apache
 
-## Deployment
-
-`mdbook build --dest-dir /var/www/html/`
-
 ## Sitemap
 
 To setup `sscli` a sitemap generator:
