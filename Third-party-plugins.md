@@ -49,6 +49,7 @@ If you are an author of a plugin, feel free to add it to this list!
 ## Backends
 
 * [`mdbook-asciidoc`](https://github.com/daviddrysdale/mdbook-asciidoc): Experimental [AsciiDoc](https://docs.asciidoctor.org/asciidoc/latest/) generator.
+* [`mdbook-asciidoc`](https://github.com/ngyewch/mdbook-asciidoc): Yet another [AsciiDoc](https://docs.asciidoctor.org/asciidoc/latest/) generator.
 * [`mdbook-epub`](https://github.com/Michael-F-Bryan/mdbook-epub): An experimental EPUB generator.
 * [`mdbook-i18n-helpers`](https://github.com/google/mdbook-i18n-helpers): Extract translatable text to a Gettext `.po` file.
 * [`mdbook-linkcheck`](https://github.com/Michael-F-Bryan/mdbook-linkcheck): Checks for broken links.
