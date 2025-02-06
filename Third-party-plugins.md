@@ -15,6 +15,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-embedify`](https://github.com/MR-Addict/mdbook-embedify): A preprocessor that allows you to embed apps to your book, like youtube, codepen and some other apps.
 - [`mdbook-footnote`](https://github.com/daviddrysdale/mdbook-footnote): Adds support for auto-numbered footnotes.
 - [`mdbook-force-relative-links`](https://github.com/poliorcetics/mdbook-force-relative-links): A preprocessor to transform absolute links into relative ones 
+- [`mdbook-github-authors`](https://github.com/VectorInstitute/mdbook-github-authors): A preprocessor for mdbook that creates chapter-level contributor sections featuring authors' GitHub profiles.
 - [`mdbook-graphviz`](https://github.com/dylanowen/mdbook-graphviz): Renders graphs using Graphviz
 - [`mdbook-haskell`](https://github.com/j-rockel/mdbook-haskell): Source code includes for Haskell.
 - [`mdbook-hide`](https://github.com/ankitrgadiya/mdbook-hide/): A preprocessor for mdbook that adds support for hidden chapters.
