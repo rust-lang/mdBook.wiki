@@ -7,6 +7,7 @@ If you are an author of a plugin, feel free to add it to this list!
 
 - [`mdbook-admonish`](https://github.com/tommilligan/mdbook-admonish): Adds support for Material Design admonishments, based on the [mkdocs-material](https://squidfunk.github.io/mkdocs-material/reference/admonitions/) implementation.
 - [`mdbook-alerts`](https://github.com/lambdalisue/rs-mdbook-alerts): A preprocessor that add [GitHub Flavored Markdown's Alerts](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts) (similar to [Obsidian's Callouts](https://help.obsidian.md/Editing+and+formatting/Callouts)) syntax support
+- [`mdbook-anchors-aweigh`](https://github.com/benfalk/anchors-aweigh): Versatile "include" style preprocessor that can target code with Treesitter queries and template the included data.
 - [`mdbook-blocks`](https://github.com/SlipperyBrick/Blocks): Add beautiful Bootstrap components to your books, also supports a live viewer for vscode to write and preview your books contents in real-time!
 - [`mdbook-classy`](https://github.com/Reviewable/mdbook-classy): Adds support for kramdown-style CSS class annotations to paragraphs.
 - [`mdbook-cmdrun`](https://github.com/FauconFan/mdbook-cmdrun): A preprocessor that runs arbitrary commands and replace the stdout of these commands inside the markdown file.
