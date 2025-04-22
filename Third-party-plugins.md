@@ -13,7 +13,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-cmdrun`](https://github.com/FauconFan/mdbook-cmdrun): A preprocessor that runs arbitrary commands and replace the stdout of these commands inside the markdown file.
 - [`mdbook-codeblocks`](https://github.com/Roms1383/mdbook-codeblocks): A preprocessor to prepend customizable vignette to code blocks.
 - [`mdbook-djot`](https://github.com/dcampbell24/mdbook-djot): A preprocessor to parse Djot (`.dj`) files into html.
-- [`mdbook-embedify`](https://github.com/MR-Addict/mdbook-embedify): A preprocessor that allows you to embed apps to your book, like youtube, codepen and some other apps.
+- [`mdbook-embedify`](https://github.com/MR-Addict/mdbook-embedify): A preprocessor that allows you to embed apps to your book, like youtube, codepen, giscus and many other apps.
 - [`mdbook-footnote`](https://github.com/daviddrysdale/mdbook-footnote): Adds support for auto-numbered footnotes.
 - [`mdbook-force-relative-links`](https://github.com/poliorcetics/mdbook-force-relative-links): A preprocessor to transform absolute links into relative ones 
 - [`mdbook-github-authors`](https://github.com/VectorInstitute/mdbook-github-authors): A preprocessor for mdbook that creates chapter-level contributor sections featuring authors' GitHub profiles.
