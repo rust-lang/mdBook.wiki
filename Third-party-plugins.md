@@ -43,6 +43,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-svgbob`](https://github.com/fzzr-/mdbook-svgbob): Turns ASCII diagrams into SVG.
 - [`mdbook-template`](https://github.com/sgoudham/mdbook-template): A preprocessor that allows the re-usability of template files with dynamic arguments.
 - [`mdbook-tera`](https://github.com/avitex/mdbook-tera): A Tera preprocessor that allows template-based rendering
+- [`mdbook-texi`](https://git.sr.ht/~pem/mdbook-texi): A backend plugin to convert to Texinfo format used in Emacs and Info
 - [`mdbook-toc`](https://github.com/badboy/mdbook-toc): Adds inline Table of Contents.
 - [`mdbook-webinclude`](https://github.com/phoenixr-codes/mdbook-webinclude): A preprocessor that includes content over HTTP
 - [`mdbook-yapp`](https://github.com/wisbery/yapp): A preprocessor for mdbook that simply replaces text in chapters.
