@@ -39,6 +39,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-private`](https://github.com/RealAtix/mdbook-private): A preprocessor that allows for private sections to be defined and hidden or kept.
 - [`mdbook-reading-time`](https://github.com/pawurb/mdbook-reading-time): A preprocessor that calculates word count and reading time.
 - [`mdbook-repl`](https://github.com/MR-Addict/mdbook-repl): A preprocessor that allows you to execute code in your markdown book without any server. Python, Typescript, Javascript etc.
+- [`mdbook-selfpath`](https://github.com/howlowck/mdbook-selfpath): A preprocessor that inserts the source file path into your book's page content.
 - [`mdbook-shiftinclude`](https://github.com/daviddrysdale/mdbook-shiftinclude): A preprocessor that allows included files to be shifted left or right.
 - [`mdbook-svgbob`](https://github.com/fzzr-/mdbook-svgbob): Turns ASCII diagrams into SVG.
 - [`mdbook-template`](https://github.com/sgoudham/mdbook-template): A preprocessor that allows the re-usability of template files with dynamic arguments.
