@@ -62,6 +62,7 @@ If you are an author of a plugin, feel free to add it to this list!
 * [`mdbook-test`](https://github.com/Michael-F-Bryan/mdbook-test): A program to run the book's contents through [rust-skeptic](https://github.com/budziq/rust-skeptic) to verify everything compiles and runs correctly (similar to `rustdoc --test`)
 * [`mdbook-texi`](https://git.sr.ht/~pem/mdbook-texi): A backend plugin to convert to Texinfo format used in Emacs and Info
 * [`mdbook-typst`](https://github.com/LegNeato/mdbook-typst): Generate PDFs, PNGs, SVGs, and raw [Typst](https://github.com/typst/typst) markup.
+* [`mdbook-tiny`](https://github.com/camerondugan/mdbook-tiny): Generate minimal html with page navigation and inline CSS.
 
 
 ## Other
