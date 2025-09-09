@@ -17,6 +17,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-footnote`](https://github.com/daviddrysdale/mdbook-footnote): Adds support for auto-numbered footnotes.
 - [`mdbook-force-relative-links`](https://github.com/poliorcetics/mdbook-force-relative-links): A preprocessor to transform absolute links into relative ones 
 - [`mdbook-github-authors`](https://github.com/VectorInstitute/mdbook-github-authors): A preprocessor for mdbook that creates chapter-level contributor sections featuring authors' GitHub profiles.
+- [`mdbook-gitinfo`](https://github.com/CompEng0001/mdbook-gitinfo): A preprocessor that injects Git metadata (e.g., commit hash, date, tag) into your rendered book's footer. This is useful for displaying build provenance or version information.
 - [`mdbook-graphviz`](https://github.com/dylanowen/mdbook-graphviz): Renders graphs using Graphviz
 - [`mdbook-haskell`](https://github.com/j-rockel/mdbook-haskell): Source code includes for Haskell.
 - [`mdbook-hide`](https://github.com/ankitrgadiya/mdbook-hide/): A preprocessor for mdbook that adds support for hidden chapters.
