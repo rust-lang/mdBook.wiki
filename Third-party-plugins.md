@@ -46,6 +46,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-template`](https://github.com/sgoudham/mdbook-template): A preprocessor that allows the re-usability of template files with dynamic arguments.
 - [`mdbook-tera`](https://github.com/avitex/mdbook-tera): A Tera preprocessor that allows template-based rendering
 - [`mdbook-toc`](https://github.com/badboy/mdbook-toc): Adds inline Table of Contents.
+- [`mdbook-qr`](https://github.com/CompEng0001/mdbook-qr): Injects QR codes via [fast_qr](https://crates.io/crates/fast-qr)
 - [`mdbook-webinclude`](https://github.com/phoenixr-codes/mdbook-webinclude): A preprocessor that includes content over HTTP
 - [`mdbook-yapp`](https://github.com/wisbery/yapp): A preprocessor for mdbook that simply replaces text in chapters.
 - [`mdbook-yml-header`](https://github.com/dvogt23/mdbook-yml-header): Clean up the yml-header in top of files from ie. [obsidian](https://obsidian.md/)
