@@ -24,6 +24,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-i18n-helpers`](https://github.com/google/mdbook-i18n-helpers): Translation support using a Gettext-based workflow.
 - [`mdbook-i18n`](https://github.com/funkill/mdbook-i18n): Enhance multi-lang version.
 - [`mdbook-image-size`](https://github.com/lhybdv/mdbook-image-size): A preprocessor that supports image size syntax.
+- [`mdbook-include-filter`](https://github.com/d4nyl0/mdbook-include-filter): Allows you to include rows from other pages, filtering by tags and mentions; transforms mdbook into a task-tracking tool.
 - [`mdbook-indexing`](https://github.com/daviddrysdale/mdbook-indexing): Adds support for index generation.
 - [`mdbook-inline-highlighting`](https://github.com/phoenixr-codes/mdbook-inline-highlighting): mdBook preprocessor that enables support for inline highlighting.
 - [`mdbook-journal`](https://benfalk.github.io/mdbook-journal/):  Workflow tool that can generate templated documentation, notes, measurements... 
