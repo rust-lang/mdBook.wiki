@@ -30,6 +30,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-journal`](https://benfalk.github.io/mdbook-journal/):  Workflow tool that can generate templated documentation, notes, measurements... 
 - [`mdbook-katex`](https://github.com/lzanini/mdbook-katex): A preprocessor rendering LaTex equations to HTML.
 - [`mdbook-keeper`](https://github.com/tfpk/mdbook-keeper): Better testing support for mdbook -- add third party crates and do testing during build.
+- [`mdbook-lint`](https://github.com/joshrotenberg/mdbook-lint): A fast, configurable markdown linter with 83 rules (55 standard, 18 mdBook-specific, 10 content). Works as both CLI and preprocessor. Supports auto-fix for 41 rules.
 - [`mdbook-mathpunc`](https://github.com/yannickseurin/mdbook-mathpunc): A preprocessor that prevents line breaks between inline math blocks and punctuation marks when using mdbook-katex.
 - [`mdbook-mermaid`](https://github.com/badboy/mdbook-mermaid): Uses [mermaid.js](https://mermaid-js.github.io/mermaid/#/) to create diagrams from text.
 - [`mdbook-morsels`](https://github.com/ang-zeyu/morsels): Alternative client-side search solution.
