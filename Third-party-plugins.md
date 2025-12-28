@@ -37,11 +37,13 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-numeq`](https://github.com/yannickseurin/mdbook-numeq): A preprocessor to automatically number centered equations and later create a link to these equations for a "LaTeX" type experience.
 - [`mdbook-numthm`](https://github.com/yannickseurin/mdbook-numthm): A preprocessor to automatically number theorems, lemmas, etc.
 - [`mdbook-pagetoc`](https://github.com/slowsage/mdbook-pagetoc): Adds sidebar table of contents. Rust wrapper for [`mdBook-pagetoc`](https://github.com/JorelAli/mdBook-pagetoc).
+- [`mdbook-permalinks`](https://docs.tonywu.dev/mdbookkit/permalinks/index.html#mdbook-permalinks): Create permalinks to files in your Git repository using paths.
 - [`mdbook-pikchr`](https://github.com/podsvirov/mdbook-pikchr): Renders [Pikchr](https://pikchr.org/) code blocks as SVG images in your book.
 - [`mdbook-plantuml`](https://github.com/sytsereitsma/mdbook-plantuml): Renders [PlantUML](https://plantuml.com/) code blocks as images in your book.
 - [`mdbook-private`](https://github.com/RealAtix/mdbook-private): A preprocessor that allows for private sections to be defined and hidden or kept.
 - [`mdbook-reading-time`](https://github.com/pawurb/mdbook-reading-time): A preprocessor that calculates word count and reading time.
 - [`mdbook-repl`](https://github.com/MR-Addict/mdbook-repl): A preprocessor that allows you to execute code in your markdown book without any server. Python, Typescript, Javascript etc.
+- [`mdbook-rustdoc-links`](https://docs.tonywu.dev/mdbookkit/rustdoc-links/index.html): Link to Rust API docs by name, [_rustdoc_-style](https://doc.rust-lang.org/rustdoc/write-documentation/linking-to-items-by-name.html).
 - [`mdbook-selfpath`](https://github.com/howlowck/mdbook-selfpath): A preprocessor that inserts the source file path into your book's page content.
 - [`mdbook-shiftinclude`](https://github.com/daviddrysdale/mdbook-shiftinclude): A preprocessor that allows included files to be shifted left or right.
 - [`mdbook-svgbob`](https://github.com/fzzr-/mdbook-svgbob): Turns ASCII diagrams into SVG.
