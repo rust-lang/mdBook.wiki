@@ -41,6 +41,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-pikchr`](https://github.com/podsvirov/mdbook-pikchr): Renders [Pikchr](https://pikchr.org/) code blocks as SVG images in your book.
 - [`mdbook-plantuml`](https://github.com/sytsereitsma/mdbook-plantuml): Renders [PlantUML](https://plantuml.com/) code blocks as images in your book.
 - [`mdbook-private`](https://github.com/RealAtix/mdbook-private): A preprocessor that allows for private sections to be defined and hidden or kept.
+- [`mdbook-quiz`](https://github.com/cognitive-engineering-lab/mdbook-quiz): A preprocessor to support  interactive quizzes.
 - [`mdbook-reading-time`](https://github.com/pawurb/mdbook-reading-time): A preprocessor that calculates word count and reading time.
 - [`mdbook-repl`](https://github.com/MR-Addict/mdbook-repl): A preprocessor that allows you to execute code in your markdown book without any server. Python, Typescript, Javascript etc.
 - [`mdbook-rustdoc-links`](https://docs.tonywu.dev/mdbookkit/rustdoc-links/index.html): Link to Rust API docs by name, [_rustdoc_-style](https://doc.rust-lang.org/rustdoc/write-documentation/linking-to-items-by-name.html).
