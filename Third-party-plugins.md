@@ -59,6 +59,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-toc`](https://github.com/badboy/mdbook-toc): Adds inline Table of Contents.
 - [`mdbook-typst-math`](https://github.com/duskmoon314/mdbook-typst-math): Uses [Typst](https://typst.app) to render math expressions.
 - [`mdbook-qr`](https://github.com/CompEng0001/mdbook-qr): Injects QR codes via [fast_qr](https://crates.io/crates/fast-qr)
+- [`mdbook-vi-mode`](https://github.com/saylesss88/mdbook-vi-mode): A preprocessor that adds Vim-style keyboard navigation to the rendered HTML book.
 - [`mdbook-webinclude`](https://github.com/phoenixr-codes/mdbook-webinclude): A preprocessor that includes content over HTTP
 - [`mdbook-yapp`](https://github.com/wisbery/yapp): A preprocessor for mdbook that simply replaces text in chapters.
 - [`mdbook-yml-header`](https://github.com/dvogt23/mdbook-yml-header): Clean up the yml-header in top of files from ie. [obsidian](https://obsidian.md/)
