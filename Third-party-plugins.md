@@ -35,6 +35,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-kanagawa-theme`](https://github.com/saylesss88/mdbook-kanagawa-theme): A preprocessor that provides different themes along with syntax-highlighting with a blog like landing page. 
 - [`mdbook-katex`](https://github.com/lzanini/mdbook-katex): A preprocessor rendering LaTex equations to HTML.
 - [`mdbook-keeper`](https://github.com/tfpk/mdbook-keeper): Better testing support for mdbook -- add third party crates and do testing during build.
+- [`mdbook-lini`](https://github.com/monfa-red/mdbook-lini): Turns `lini` code blocks into SVG diagrams with [Lini](https://lini.rs).
 - [`mdbook-lint`](https://github.com/joshrotenberg/mdbook-lint): A fast, configurable markdown linter with 83 rules (55 standard, 18 mdBook-specific, 10 content). Works as both CLI and preprocessor. Supports auto-fix for 41 rules.
 - [`mdbook-mathpunc`](https://github.com/yannickseurin/mdbook-mathpunc): A preprocessor that prevents line breaks between inline math blocks and punctuation marks when using mdbook-katex.
 - [`mdbook-mermaid`](https://github.com/badboy/mdbook-mermaid): Uses [mermaid.js](https://mermaid-js.github.io/mermaid/#/) to create diagrams from text.
