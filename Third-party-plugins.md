@@ -27,6 +27,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-hide`](https://github.com/ankitrgadiya/mdbook-hide/): A preprocessor for mdbook that adds support for hidden chapters.
 - [`mdbook-i18n-helpers`](https://github.com/google/mdbook-i18n-helpers): Translation support using a Gettext-based workflow.
 - [`mdbook-i18n`](https://github.com/funkill/mdbook-i18n): Enhance multi-lang version.
+- [`mdbook-icons`](https://github.com/ld3z/mdbook-icons): A mdbook preprocessor that turns icon shortcodes into SVGs from Iconify.
 - [`mdbook-image-size`](https://github.com/lhybdv/mdbook-image-size): A preprocessor that supports image size syntax.
 - [`mdbook-include-filter`](https://github.com/d4nyl0/mdbook-include-filter): Allows you to include rows from other pages, filtering by tags and mentions; transforms mdbook into a task-tracking tool.
 - [`mdbook-indexing`](https://github.com/daviddrysdale/mdbook-indexing): Adds support for index generation.
@@ -44,6 +45,7 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-numeq`](https://github.com/yannickseurin/mdbook-numeq): A preprocessor to automatically number centered equations and later create a link to these equations for a "LaTeX" type experience.
 - [`mdbook-numthm`](https://github.com/yannickseurin/mdbook-numthm): A preprocessor to automatically number theorems, lemmas, etc.
 - [`mdbook-pagetoc`](https://github.com/slowsage/mdbook-pagetoc): Adds sidebar table of contents. Rust wrapper for [`mdBook-pagetoc`](https://github.com/JorelAli/mdBook-pagetoc).
+- [`mdbook-pele`](https://github.com/ld3z/mdbook-pele): An mdbook preprocessor that renders Mermaid diagrams with Pele
 - [`mdbook-permalinks`](https://docs.tonywu.dev/mdbookkit/permalinks/index.html#mdbook-permalinks): Create permalinks to files in your Git repository using paths.
 - [`mdbook-pikchr`](https://github.com/podsvirov/mdbook-pikchr): Renders [Pikchr](https://pikchr.org/) code blocks as SVG images in your book.
 - [`mdbook-plantuml`](https://github.com/sytsereitsma/mdbook-plantuml): Renders [PlantUML](https://plantuml.com/) code blocks as images in your book.
@@ -66,7 +68,6 @@ If you are an author of a plugin, feel free to add it to this list!
 - [`mdbook-yapp`](https://github.com/wisbery/yapp): A preprocessor for mdbook that simply replaces text in chapters.
 - [`mdbook-yml-header`](https://github.com/dvogt23/mdbook-yml-header): Clean up the yml-header in top of files from ie. [obsidian](https://obsidian.md/)
 - [`mdbook-termlink`](https://github.com/rubentalstra/mdbook-termlink): A preprocessor for mdbook that automatically links glossary terms throughout your documentation.
-- [`mdbook-icons`](https://github.com/ld3z/mdbook-icons): A mdbook preprocessor that turns icon shortcodes into SVGs from Iconify.
 
 ## Backends
 
