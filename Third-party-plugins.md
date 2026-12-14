@@ -76,6 +76,7 @@ If you are an author of a plugin, feel free to add it to this list!
 * [`mdbook-epub`](https://github.com/Michael-F-Bryan/mdbook-epub): An experimental EPUB generator.
 * [`mdbook-i18n-helpers`](https://github.com/google/mdbook-i18n-helpers): Extract translatable text to a Gettext `.po` file.
 * [`mdbook-linkcheck`](https://github.com/Michael-F-Bryan/mdbook-linkcheck): Checks for broken links.
+* [`mdbook-madman`](https://github.com/topiary/mdbook-madman): Highly configurable manpage generator, with mdBook 0.5 support.
 * [`mdbook-man`](https://github.com/vv9k/mdbook-man): Generates man pages.
 * [`mdbook-pandoc`](https://github.com/max-heller/mdbook-pandoc): Generate PDFs and more with [Pandoc](https://pandoc.org/).
 * [`mdbook-pdf`](https://github.com/HollowMan6/mdbook-pdf): Generate PDF, based on [headless_chrome](https://github.com/atroche/rust-headless-chrome) and [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/tot/Page/#method-printToPDF).
